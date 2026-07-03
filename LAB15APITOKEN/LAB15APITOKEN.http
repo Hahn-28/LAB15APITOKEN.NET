@@ -1,0 +1,6 @@
+@LAB15APITOKEN_HostAddress = http://localhost:5018
+
+GET {{LAB15APITOKEN_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
